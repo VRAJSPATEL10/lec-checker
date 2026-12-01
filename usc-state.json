@@ -1,17 +1,17 @@
 {
   "groups": {
     "20271|CSCI 566|A": {
-      "isOpen": false,
-      "openSeats": 0,
+      "isOpen": true,
+      "openSeats": 51,
       "sections": [
         {
           "id": "30387",
           "type": "Lecture",
-          "total": 270,
-          "registered": 270
+          "total": 320,
+          "registered": 269
         }
       ]
     }
   },
-  "updatedAt": "2026-11-30T11:53:23.024Z"
+  "updatedAt": "2026-12-01T00:25:09.836Z"
 }
